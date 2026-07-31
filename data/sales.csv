@@ -1,0 +1,7 @@
+Date,Product,Category,Price,Quantity,City,CustomerAge
+2026-01-01,Phone,Electronics,50000,1,Moscow,23
+2026-01-03,Laptop,Electronics,90000,1,Moscow,31
+2026-02-10,Mouse,Electronics,1500,2,Kazan,20
+2026-03-15,Chair,Furniture,8000,1,SPB,28
+2026-03-20,Desk,Furniture,15000,1,Moscow,35
+2026-04-12,Book,Books,700,3,SPB,19
